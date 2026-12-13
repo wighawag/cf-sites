@@ -1,0 +1,37 @@
+{
+	"name": "cf-sites",
+	"version": "0.1.0",
+	"description": "Declare Cloudflare Pages sites in a repo's sites.json (one domain per line, mode from the subdomain) and sync them with one command. Deploys on every push, no CI workflow.",
+	"keywords": [
+		"cloudflare",
+		"cloudflare-pages",
+		"static-site",
+		"deploy",
+		"cli",
+		"sites"
+	],
+	"homepage": "https://github.com/wighawag/cf-sites#readme",
+	"bugs": {
+		"url": "https://github.com/wighawag/cf-sites/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/wighawag/cf-sites.git"
+	},
+	"license": "AGPL-3.0-only",
+	"author": "wighawag",
+	"type": "module",
+	"bin": {
+		"cf-sites": "bin/cf-sites.mjs"
+	},
+	"files": [
+		"bin",
+		"src"
+	],
+	"scripts": {
+		"test": "node --test test/*.test.mjs"
+	},
+	"engines": {
+		"node": ">=22"
+	}
+}
